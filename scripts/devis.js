@@ -29,6 +29,9 @@
     var offerGroup = document.getElementById('quote-auto-offers');
     offerGroup.hidden = offerGroup.disabled = !isCar;
     document.getElementById('quote-car-note').hidden = !isCar;
+    document.getElementById('quote-furniture-prices').hidden = isCar;
+    document.getElementById('quote-canape-prices').hidden = service.value !== 'canape';
+    document.getElementById('quote-fauteuil-prices').hidden = service.value !== 'fauteuil';
     showField(car, 'quote-car-label', isCar);
     showField(form.elements.namedItem('count'), 'quote-count-label', !isCar);
     showField(form.elements.namedItem('material'), 'quote-material-label', !isCar);

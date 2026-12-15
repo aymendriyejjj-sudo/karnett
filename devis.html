@@ -72,7 +72,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="devis-titre">Préparer mon devis</h2>
-        <p>Choisissez votre prestation et votre date de week-end. Les frais de déplacement s’ajoutent ; Karnett vous confirme le total et le créneau avant toute réservation.</p>
+        <p>Choisissez votre prestation et votre date de week-end. Karnett vous confirme les éventuels frais de déplacement, le total et le créneau avant toute réservation.</p>
         <p id="quote-car-note"><strong>Véhicule très sale :</strong> Si l’intérieur est très sale et que cela n’a pas été signalé, un supplément peut s’appliquer si le nettoyage demande plus de travail. Son montant vous est indiqué avant le nettoyage et n’est appliqué qu’avec votre accord.</p>
       </div>
       <noscript><p>Si le formulaire ne s’affiche pas, indiquez directement votre formule, votre commune et votre date souhaitée sur WhatsApp.</p></noscript>
@@ -91,6 +91,7 @@
         </fieldset>
         <fieldset class="quote-offers" id="quote-auto-offers">
           <legend>Formules voiture</legend>
+          <p class="quote-hint">Frais de déplacement en supplément pour les voitures.</p>
           <div class="quote-grid">
             <label class="quote-option">
               <input type="radio" name="offer" value="sans" required>
@@ -102,6 +103,11 @@
             </label>
           </div>
         </fieldset>
+        <div id="quote-furniture-prices" hidden>
+          <p id="quote-canape-prices" class="quote-hint" hidden><strong>Canapés droits : 45 € (2 places) ou 55 € (3 places). Canapé d’angle : à partir de 79,50 €.</strong></p>
+          <p id="quote-fauteuil-prices" class="quote-hint" hidden><strong>Fauteuil standard : 29,50 € par fauteuil. Chaises, poufs et autres assises : sur devis.</strong></p>
+          <p class="quote-hint">Déplacement inclus à Chartres et Mainvilliers. Dans les autres communes, les frais éventuels sont annoncés avec le devis. Le tarif est confirmé après réception des photos.</p>
+        </div>
         <fieldset>
           <legend>2. Précisez votre demande</legend>
           <div class="quote-grid">
