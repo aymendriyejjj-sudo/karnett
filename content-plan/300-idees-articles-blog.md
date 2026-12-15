@@ -186,8 +186,8 @@ Total : 299 idées d'articles, classées par thématique. Chaque titre peut êtr
 144. Nettoyage intérieur voiture : la différence entre un rafraîchissement et une remise à neuf
 145. Pourquoi confier le nettoyage intérieur à un professionnel plutôt qu'à une station de lavage
 146. Nettoyage intérieur voiture : comment se déroule le paiement et la prise de rendez-vous
-147. Nettoyage intérieur voiture : que couvre exactement la formule Express
-148. Nettoyage intérieur voiture : que couvre exactement la formule Premium
+147. Nettoyage intérieur voiture : que couvre exactement la formule sans shampouinage
+148. Nettoyage intérieur voiture : que couvre exactement la formule avec shampouinage
 149. Nettoyage intérieur voiture d'occasion fraîchement achetée : pourquoi c'est recommandé
 
 ## Déclinaisons locales thème x ville — backlog long terme (150)

@@ -98,7 +98,7 @@
   .method-item h3{font-size:20px;}
   .method-item p{color:var(--ink-soft); font-size:15px;}
 
-  .pricing-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  .pricing-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px;}
   .price-card{border:1px solid var(--line); padding:34px 28px; background:var(--white); display:flex; flex-direction:column;}
   .price-card.featured{border-color:var(--ink); position:relative;}
   .price-card.featured::before{content:'Le plus demandé'; position:absolute; top:-1px; right:-1px; background:var(--ink); color:var(--white); font-size:11px; padding:6px 12px; font-family:'JetBrains Mono',monospace; letter-spacing:.04em;}

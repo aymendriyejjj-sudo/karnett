@@ -153,10 +153,8 @@ def call_claude(idea):
 intérieur automobile à domicile qui intervient autour de Chartres (Chartres, Mainvilliers, Lucé,
 Luisant) ainsi qu'à Montereau-Fault-Yonne, Melun, Fontainebleau, Nemours, Provins, Sens et environs.
 Les interventions ont lieu uniquement le samedi et le dimanche sur rendez-vous ; le client doit
-prévoir une prise 230 V accessible près du véhicule. Autour de Chartres, indiquez « sur devis » :
-n'annoncez pas de prix de départ dans cette zone. Pour les autres zones, Express dès 29 € est limitée
-à Montereau et ses communes proches ; Complet dès 49 € et Premium dès 79 €. Les tarifs sont toujours
-des prix de départ, confirmés avant intervention selon le véhicule et son état.
+prévoir une prise 230 V accessible près du véhicule. Deux offres partout : Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.
+N’invente pas d’autres prix, promotions, forfaits ou exceptions géographiques.
 
 Ton : professionnel, direct, jamais survendeur. Phrases courtes. Pas de remplissage.
 Longueur du corps de l'article : 500 à 700 mots, en français.
@@ -275,6 +273,7 @@ def build_article_html(slug, article):
   </section>
 
   <section class="cta-band wrap">
+    <p class="price-note">Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation. <a href="/#tarifs">Comparer les formules</a>.</p>
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis sans engagement sur WhatsApp. Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <div class="cta-actions">

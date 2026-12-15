@@ -29,88 +29,7 @@
 <link rel="stylesheet" href="/css/karnett.css">
 
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://karnett.fr/#website",
-      "url": "https://karnett.fr/",
-      "name": "Karnett",
-      "inLanguage": "fr-FR"
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://karnett.fr/#organization",
-      "name": "Karnett",
-      "url": "https://karnett.fr/",
-      "logo": { "@type": "ImageObject", "url": "https://karnett.fr/images/karnett-icon.svg" },
-      "contactPoint": [{ "@type": "ContactPoint", "telephone": "+33782107303", "contactType": "customer service", "areaServed": "FR", "availableLanguage": "French" }]
-    },
-    {
-      "@type": ["LocalBusiness", "AutoWash"],
-      "@id": "https://karnett.fr/#business",
-      "name": "Karnett — Nettoyage intérieur automobile",
-      "image": "https://karnett.fr/images/avant-apres-1.webp",
-      "url": "https://karnett.fr/",
-      "telephone": "+33782107303",
-      "description": "Nettoyage intérieur de voiture à domicile : aspiration, sièges, tapis, plastiques, désodorisation. Chartres, Mainvilliers et communes voisines, ainsi que Montereau-Fault-Yonne, Melun et Fontainebleau.",
-      "address": { "@type": "PostalAddress", "addressLocality": "Montereau-Fault-Yonne", "postalCode": "77130", "addressRegion": "Île-de-France", "addressCountry": "FR" },
-      "geo": { "@type": "GeoCoordinates", "latitude": 48.3847, "longitude": 2.9506 },
-      "areaServed": [
-        { "@type": "City", "name": "Chartres" },
-        { "@type": "City", "name": "Mainvilliers" },
-        { "@type": "City", "name": "Lucé" },
-        { "@type": "City", "name": "Luisant" },
-        { "@type": "City", "name": "Montereau-Fault-Yonne" },
-        { "@type": "City", "name": "Varennes-sur-Seine" },
-        { "@type": "City", "name": "Cannes-Écluse" },
-        { "@type": "City", "name": "La Grande-Paroisse" },
-        { "@type": "City", "name": "Champagne-sur-Seine" },
-        { "@type": "City", "name": "Vernou-la-Celle-sur-Seine" },
-        { "@type": "City", "name": "Villeneuve-la-Guyard" },
-        { "@type": "City", "name": "Pont-sur-Yonne" },
-        { "@type": "City", "name": "Saint-Mammès" },
-        { "@type": "City", "name": "Moret-Loing-et-Orvanne" },
-        { "@type": "City", "name": "Thomery" },
-        { "@type": "City", "name": "Fontainebleau" },
-        { "@type": "City", "name": "Avon" },
-        { "@type": "City", "name": "Nemours" },
-        { "@type": "City", "name": "Bois-le-Roi" },
-        { "@type": "City", "name": "Melun" },
-        { "@type": "City", "name": "Dammarie-les-Lys" },
-        { "@type": "City", "name": "Le Mée-sur-Seine" },
-        { "@type": "City", "name": "Sens" },
-        { "@type": "City", "name": "Provins" }
-      ],
-      "makesOffer": [
-        { "@type": "Offer", "name": "Express", "price": "29", "priceCurrency": "EUR", "itemOffered": { "@type": "Service", "name": "Nettoyage intérieur express" } },
-        { "@type": "Offer", "name": "Complet", "price": "49", "priceCurrency": "EUR", "itemOffered": { "@type": "Service", "name": "Nettoyage intérieur complet" } },
-        { "@type": "Offer", "name": "Premium", "price": "79", "priceCurrency": "EUR", "itemOffered": { "@type": "Service", "name": "Nettoyage intérieur premium avec shampouinage" } }
-      ]
-    },
-    {
-      "@type": "Service",
-      "name": "Nettoyage intérieur automobile à domicile",
-      "serviceType": "Nettoyage intérieur de véhicule",
-      "provider": { "@id": "https://karnett.fr/#business" },
-      "areaServed": ["Agglomération de Chartres", "Sud Seine-et-Marne"]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://karnett.fr/#faq",
-      "mainEntity": [
-        { "@type": "Question", "name": "Combien coûte un nettoyage intérieur de voiture ?", "acceptedAnswer": { "@type": "Answer", "text": "Chez Karnett, le nettoyage intérieur démarre à 29€ pour la formule Express (aspiration, plastiques, vitres), 49€ pour la formule Complet (nettoyage approfondi), et 79€ pour la formule Premium avec shampouinage des sièges. Autour de Chartres, les tarifs sont sur devis. Le tarif dépend de l'état et de la taille du véhicule." } },
-        { "@type": "Question", "name": "Intervenez-vous à domicile ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, Karnett se déplace à votre domicile ou sur votre lieu de travail. Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule." } },
-        { "@type": "Question", "name": "Quelles villes desservez-vous ?", "acceptedAnswer": { "@type": "Answer", "text": "Karnett intervient à Montereau-Fault-Yonne et ses environs proches (Varennes-sur-Seine, Cannes-Écluse, La Grande-Paroisse, Champagne-sur-Seine, Moret-Loing-et-Orvanne, Saint-Mammès), ainsi qu’à Fontainebleau, Avon, Nemours, Melun, Dammarie-les-Lys, Sens et Provins. Karnett intervient aussi à Chartres, Mainvilliers, Lucé et Luisant." } },
-        { "@type": "Question", "name": "Combien de temps dure un nettoyage intérieur ?", "acceptedAnswer": { "@type": "Answer", "text": "Comptez 30 à 40 minutes pour la formule Express, environ 1h à 1h15 pour la formule Complet, et 1h30 à 2h pour la formule Premium avec shampouinage des sièges." } },
-        { "@type": "Question", "name": "Comment se déroule le paiement ?", "acceptedAnswer": { "@type": "Answer", "text": "Le paiement se fait en espèces de préférence, ou par virement instantané, une fois la prestation terminée." } },
-        { "@type": "Question", "name": "Comment réserver une prestation ?", "acceptedAnswer": { "@type": "Answer", "text": "La réservation se fait directement par WhatsApp : décrivez votre véhicule, votre ville et la formule souhaitée, et vous recevez une réponse rapide avec un créneau et un tarif précis." } },
-        { "@type": "Question", "name": "La formule Express est-elle disponible partout ?", "acceptedAnswer": { "@type": "Answer", "text": "La formule Express à 29€ est disponible à Montereau et dans les communes proches. Pour les villes plus éloignées comme Fontainebleau, Melun ou Nemours, la prestation démarre à la formule Complet (49€), et, autour de Chartres, nous établissons un devis." } }
-      ]
-    }
-  ]
-}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://karnett.fr/#website","url":"https://karnett.fr/","name":"Karnett","inLanguage":"fr-FR"},{"@type":"Organization","@id":"https://karnett.fr/#organization","name":"Karnett","url":"https://karnett.fr/","logo":{"@type":"ImageObject","url":"https://karnett.fr/images/karnett-icon.svg"},"contactPoint":[{"@type":"ContactPoint","telephone":"+33782107303","contactType":"customer service","areaServed":"FR","availableLanguage":"French"}]},{"@type":["LocalBusiness","AutoWash"],"@id":"https://karnett.fr/#business","name":"Karnett — Nettoyage intérieur automobile","image":"https://karnett.fr/images/avant-apres-1.webp","url":"https://karnett.fr/","telephone":"+33782107303","description":"Nettoyage intérieur de voiture à domicile : aspiration, sièges, tapis, plastiques, désodorisation. Chartres, Mainvilliers et communes voisines, ainsi que Montereau-Fault-Yonne, Melun et Fontainebleau.","address":{"@type":"PostalAddress","addressLocality":"Montereau-Fault-Yonne","postalCode":"77130","addressRegion":"Île-de-France","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":48.3847,"longitude":2.9506},"areaServed":[{"@type":"City","name":"Chartres"},{"@type":"City","name":"Mainvilliers"},{"@type":"City","name":"Lucé"},{"@type":"City","name":"Luisant"},{"@type":"City","name":"Montereau-Fault-Yonne"},{"@type":"City","name":"Varennes-sur-Seine"},{"@type":"City","name":"Cannes-Écluse"},{"@type":"City","name":"La Grande-Paroisse"},{"@type":"City","name":"Champagne-sur-Seine"},{"@type":"City","name":"Vernou-la-Celle-sur-Seine"},{"@type":"City","name":"Villeneuve-la-Guyard"},{"@type":"City","name":"Pont-sur-Yonne"},{"@type":"City","name":"Saint-Mammès"},{"@type":"City","name":"Moret-Loing-et-Orvanne"},{"@type":"City","name":"Thomery"},{"@type":"City","name":"Fontainebleau"},{"@type":"City","name":"Avon"},{"@type":"City","name":"Nemours"},{"@type":"City","name":"Bois-le-Roi"},{"@type":"City","name":"Melun"},{"@type":"City","name":"Dammarie-les-Lys"},{"@type":"City","name":"Le Mée-sur-Seine"},{"@type":"City","name":"Sens"},{"@type":"City","name":"Provins"}],"makesOffer":[{"@type":"Offer","name":"Nettoyage intérieur sans shampouinage","price":"70","priceCurrency":"EUR","description":"Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.","url":"https://karnett.fr/#tarifs"},{"@type":"Offer","name":"Nettoyage intérieur avec shampouinage","price":"100","priceCurrency":"EUR","description":"Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.","url":"https://karnett.fr/#tarifs"}]},{"@type":"Service","name":"Nettoyage intérieur automobile à domicile","serviceType":"Nettoyage intérieur de véhicule","provider":{"@id":"https://karnett.fr/#business"},"areaServed":["Agglomération de Chartres","Sud Seine-et-Marne"]},{"@type":"FAQPage","@id":"https://karnett.fr/#faq","mainEntity":[{"@type":"Question","name":"Combien coûte un nettoyage intérieur de voiture ?","acceptedAnswer":{"@type":"Answer","text":"Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation."}},{"@type":"Question","name":"Intervenez-vous à domicile ?","acceptedAnswer":{"@type":"Answer","text":"Oui, Karnett se déplace à votre domicile ou sur votre lieu de travail. Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule."}},{"@type":"Question","name":"Quelles villes desservez-vous ?","acceptedAnswer":{"@type":"Answer","text":"Karnett intervient à Montereau-Fault-Yonne et ses environs proches (Varennes-sur-Seine, Cannes-Écluse, La Grande-Paroisse, Champagne-sur-Seine, Moret-Loing-et-Orvanne, Saint-Mammès), ainsi qu’à Fontainebleau, Avon, Nemours, Melun, Dammarie-les-Lys, Sens et Provins. Karnett intervient aussi à Chartres, Mainvilliers, Lucé et Luisant."}},{"@type":"Question","name":"Combien de temps dure un nettoyage intérieur ?","acceptedAnswer":{"@type":"Answer","text":"La durée dépend de la taille et de l’état du véhicule, ainsi que de la formule choisie. Elle est précisée au moment de la réservation."}},{"@type":"Question","name":"Comment se déroule le paiement ?","acceptedAnswer":{"@type":"Answer","text":"Le paiement se fait en espèces de préférence, ou par virement instantané, une fois la prestation terminée."}},{"@type":"Question","name":"Comment réserver une prestation ?","acceptedAnswer":{"@type":"Answer","text":"La réservation se fait directement par WhatsApp : décrivez votre véhicule, votre ville et la formule souhaitée, et vous recevez une réponse rapide avec un créneau et un tarif précis."}},{"@type":"Question","name":"Les deux formules sont-elles disponibles dans cette zone ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation."}}]}]}
 </script>
 <link rel="stylesheet" href="/css/consent.css">
 </head>
@@ -170,10 +89,10 @@
 
     <div class="hero-frame">
       <div class="hero-stats">
-        <div><div class="num mono">3</div><div class="label">Formules claires</div></div>
+        <div><div class="num mono">2</div><div class="label">Formules claires</div></div>
         <div><div class="num mono">20+</div><div class="label">Communes desservies</div></div>
         <div><div class="num mono">2 jours</div><div class="label">Samedi et dimanche</div></div>
-        <div><div class="num mono">29€</div><div class="label">Dès, secteur Montereau</div></div>
+        <div><div class="num mono">70 €</div><div class="label">Sans shampouinage, hors déplacement</div></div>
       </div>
     </div>
   </section>
@@ -213,7 +132,7 @@
           <h3>Sièges &amp; odeurs</h3>
           <p>Shampouinage des sièges tissu ou soin du cuir, et traitement des mauvaises odeurs.</p>
           <ul>
-            <li><a href="/nettoyage-sieges-voiture.html" style="text-decoration:underline;">Shampouinage sièges (Premium)</a></li>
+            <li><a href="/nettoyage-sieges-voiture.html" style="text-decoration:underline;">Shampouinage des sièges</a></li>
             <li>Nettoyage et soin du cuir</li>
             <li>Désodorisation en profondeur</li>
           </ul>
@@ -316,50 +235,33 @@
       <div class="section-head reveal">
         <div class="eyebrow">Tarifs</div>
         <h2 id="tarifs-h2">Quel prix pour un nettoyage intérieur de voiture à domicile ?</h2>
-        <p>Express dès 29€ à Montereau et dans les communes proches, Complet dès 49€ et Premium dès 79€. Les conditions des autres zones figurent ci-dessous. À Chartres et dans les communes voisines, le tarif est établi sur devis. Le tarif final dépend de l'état et de la taille du véhicule et vous est confirmé avant l'intervention.</p>
+        <p>Deux formules de nettoyage intérieur à domicile, dans toutes nos zones.</p>
       </div>
-
       <div class="pricing-grid reveal">
         <div class="price-card">
-          <div class="price-name">Express</div>
-          <div class="price-amount">29€ <span>dès</span></div>
-          <div class="price-desc">Un rafraîchissement rapide, pour un intérieur déjà entretenu.</div>
+          <div class="price-name">Sans shampouinage</div>
+          <div class="price-amount">70 €</div>
+          <div class="price-desc">Un nettoyage intérieur complet, sans shampouinage.</div>
           <ul class="price-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Aspiration sièges, tapis, coffre</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Dépoussiérage plastiques visibles</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Vitres intérieures</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Désodorisation légère</li>
+            <li>Aspiration des sièges, des tapis, des sols et du coffre</li>
+            <li>Nettoyage des plastiques, des portes et des vitres intérieures</li>
+            <li>Nettoyage des recoins de l’habitacle</li>
           </ul>
-          <a id="waExpressBtn" href="#" class="btn btn-ghost">Réserver Express</a>
+          <a id="waSansBtn" href="#" class="btn btn-ghost">Réserver sans shampouinage</a>
         </div>
-
-        <div class="price-card featured">
-          <div class="price-name">Complet</div>
-          <div class="price-amount">49€ <span>dès</span></div>
-          <div class="price-desc">Le nettoyage intérieur en profondeur, pour un usage quotidien.</div>
-          <ul class="price-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Tout le contenu Express</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Aspiration approfondie (recoins)</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Nettoyage détaillé plastiques et portes</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Désodorisation renforcée</li>
-          </ul>
-          <a id="waCompletBtn" href="#" class="btn btn-wa">Réserver Complet</a>
-        </div>
-
         <div class="price-card">
-          <div class="price-name">Premium</div>
-          <div class="price-amount">79€ <span>dès</span></div>
-          <div class="price-desc">La remise à neuf complète de l'habitacle.</div>
+          <div class="price-name">Avec shampouinage</div>
+          <div class="price-amount">100 €</div>
+          <div class="price-desc">Le nettoyage intérieur complet, avec shampouinage.</div>
           <ul class="price-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Tout le contenu Complet</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Shampouinage sièges ou soin cuir</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Shampouinage tapis / moquette</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Traitement anti-odeurs en profondeur</li>
+            <li>Toute la prestation de la formule à 70 €</li>
+            <li>Shampouinage des sièges en tissu, des tapis et de la moquette</li>
+            <li>Soin adapté pour les sièges en cuir</li>
           </ul>
-          <a id="waPremiumBtn" href="#" class="btn btn-ghost">Réserver Premium</a>
+          <a id="waAvecBtn" href="#" class="btn btn-wa">Réserver avec shampouinage</a>
         </div>
       </div>
-      <p class="price-note">La formule Express est disponible à Montereau et communes proches. Pour Fontainebleau, Melun, Nemours, la prestation démarre à la formule Complet. À Chartres, Mainvilliers, Lucé et Luisant, demandez un devis.</p>
+      <p class="price-note">Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.</p>
     </div>
   </section>
 
@@ -374,7 +276,7 @@
 
       <div class="zones-block reveal">
         <h3>Chartres et agglomération</h3>
-        <div class="zones-sub">Tarif sur devis · samedi et dimanche</div>
+        <div class="zones-sub">Deux formules · frais de déplacement en supplément</div>
         <div class="zones-tags">
 <a class="zone-tag" href="/nettoyage-voiture-chartres.html">Chartres</a>
 <a class="zone-tag" href="/nettoyage-voiture-mainvilliers.html">Mainvilliers</a>
@@ -383,7 +285,7 @@
         </div>
 
         <h3>Montereau &amp; communes proches</h3>
-        <div class="zones-sub">Les 3 formules disponibles, Express incluse</div>
+        <div class="zones-sub">Deux formules · frais de déplacement en supplément</div>
         <div class="zones-tags">
           <span class="zone-tag near">Montereau-Fault-Yonne</span>
           <span class="zone-tag near">Varennes-sur-Seine</span>
@@ -399,7 +301,7 @@
         </div>
 
         <h3>Zone élargie</h3>
-        <div class="zones-sub">À partir de la formule Complet</div>
+        <div class="zones-sub">Deux formules · frais de déplacement en supplément</div>
         <div class="zones-tags">
           <span class="zone-tag">Fontainebleau</span>
           <span class="zone-tag">Avon</span>
@@ -443,7 +345,7 @@
       <div class="faq-list reveal">
         <details>
           <summary>Combien coûte un nettoyage intérieur de voiture ?<span class="faq-icon"></span></summary>
-          <div class="faq-answer">Le nettoyage intérieur démarre à 29€ pour la formule Express, 49€ pour la formule Complet et 79€ pour la formule Premium avec shampouinage des sièges. Autour de Chartres, les tarifs sont sur devis. Le prix exact dépend de l'état et de la taille du véhicule et vous est confirmé avant l'intervention.</div>
+          <div class="faq-answer">Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.</div>
         </details>
         <details>
           <summary>Intervenez-vous à domicile ?<span class="faq-icon"></span></summary>
@@ -455,15 +357,15 @@
         </details>
         <details>
           <summary>Combien de temps dure une prestation ?<span class="faq-icon"></span></summary>
-          <div class="faq-answer">Comptez 30 à 40 minutes pour la formule Express, environ 1h à 1h15 pour la formule Complet, et 1h30 à 2h pour la formule Premium avec shampouinage des sièges.</div>
+          <div class="faq-answer">La durée dépend de la taille et de l’état du véhicule, ainsi que de la formule choisie. Elle est précisée au moment de la réservation.</div>
         </details>
         <details>
           <summary>Comment se passe le paiement ?<span class="faq-icon"></span></summary>
           <div class="faq-answer">Le paiement se fait en espèces de préférence, ou par virement instantané, une fois la prestation terminée et validée ensemble.</div>
         </details>
         <details>
-          <summary>La formule Express est-elle disponible partout ?<span class="faq-icon"></span></summary>
-          <div class="faq-answer">La formule Express à 29€ est disponible à Montereau et dans les communes proches. Pour les villes plus éloignées comme Fontainebleau, Melun ou Nemours, la prestation démarre à la formule Complet (49€), et, autour de Chartres, nous établissons un devis.</div>
+          <summary>Les deux formules sont-elles disponibles dans cette zone ?<span class="faq-icon"></span></summary>
+          <div class="faq-answer">Oui. Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.</div>
         </details>
       </div>
     </div>
@@ -556,9 +458,8 @@
   document.getElementById('waHeroBtn').href = waLink(msgGeneric);
   document.getElementById('waContactBtn').href = waLink(msgGeneric);
   document.getElementById('waFinalBtn').href = waLink(msgGeneric);
-  document.getElementById('waExpressBtn').href = waLink(msgFormule("Express (29€)"));
-  document.getElementById('waCompletBtn').href = waLink(msgFormule("Complet (49€)"));
-  document.getElementById('waPremiumBtn').href = waLink(msgFormule("Premium (79€)"));
+  document.getElementById('waSansBtn').href = waLink(msgFormule("sans shampouinage (70 € + déplacement)"));
+  document.getElementById('waAvecBtn').href = waLink(msgFormule("avec shampouinage (100 € + déplacement)"));
   function msgFormule(f){ return "Bonjour Karnett, je souhaite réserver la formule " + f + " (nettoyage intérieur). Véhicule : ... / Ville : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non."; }
 
   var cmp = document.getElementById('compare');
