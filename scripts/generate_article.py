@@ -33,6 +33,9 @@ REDIRECTS_FILE = os.path.join(REPO_ROOT, "_redirects")
 
 # Villes disponibles pour le maillage interne (doit rester cohérent avec city_data.py)
 CITY_SLUGS = {
+    "Champhol": "nettoyage-voiture-champhol",
+    "Le Coudray": "nettoyage-voiture-le-coudray",
+    "Barjouville": "nettoyage-voiture-barjouville",
     "Amilly": "nettoyage-voiture-amilly",
     "Lèves": "nettoyage-voiture-leves",
     "Bailleau-l’Évêque": "nettoyage-voiture-bailleau-l-eveque",
@@ -154,7 +157,7 @@ def call_claude(idea):
 
     system_prompt = f"""Tu écris un article de blog SEO pour Karnett, une entreprise de nettoyage
 intérieur automobile à domicile qui intervient autour de Chartres (Chartres, Mainvilliers, Lucé,
-Luisant, Amilly, Lèves et Bailleau-l’Évêque) ainsi qu'à Montereau-Fault-Yonne, Melun, Fontainebleau, Nemours, Provins, Sens et environs.
+Luisant, Champhol, Le Coudray, Barjouville, Amilly, Lèves et Bailleau-l’Évêque) ainsi qu'à Montereau-Fault-Yonne, Melun, Fontainebleau, Nemours, Provins, Sens et environs.
 Les interventions ont lieu uniquement le samedi et le dimanche sur rendez-vous ; le client doit
 prévoir une prise 230 V accessible près du véhicule. Deux offres partout : Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.
 N’invente pas d’autres prix, promotions, forfaits ou exceptions géographiques.
