@@ -33,6 +33,11 @@ REDIRECTS_FILE = os.path.join(REPO_ROOT, "_redirects")
 
 # Villes disponibles pour le maillage interne (doit rester cohérent avec city_data.py)
 CITY_SLUGS = {
+    "Chartres": "nettoyage-voiture-chartres",
+    "Mainvilliers": "nettoyage-voiture-mainvilliers",
+    "Lucé": "nettoyage-voiture-luce",
+    "Luisant": "nettoyage-voiture-luisant",
+
     "Montereau-Fault-Yonne": "nettoyage-voiture-montereau-fault-yonne",
     "Melun": "nettoyage-voiture-melun",
     "Fontainebleau": "nettoyage-voiture-fontainebleau",
@@ -145,10 +150,13 @@ def call_claude(idea):
     city_names = list(CITY_SLUGS.keys())
 
     system_prompt = f"""Tu écris un article de blog SEO pour Karnett, une entreprise de nettoyage
-intérieur automobile à domicile basée à Montereau-Fault-Yonne (Seine-et-Marne, France),
-qui intervient aussi à Melun, Fontainebleau, Nemours, Provins, Sens et une quinzaine
-d'autres communes du sud Seine-et-Marne. Trois formules existent : Express (29€), Complet (49€),
-Premium (79€, avec shampouinage des sièges).
+intérieur automobile à domicile qui intervient autour de Chartres (Chartres, Mainvilliers, Lucé,
+Luisant) ainsi qu'à Montereau-Fault-Yonne, Melun, Fontainebleau, Nemours, Provins, Sens et environs.
+Les interventions ont lieu uniquement le samedi et le dimanche sur rendez-vous ; le client doit
+prévoir une prise 230 V accessible près du véhicule. Autour de Chartres, indiquez « sur devis » :
+n'annoncez pas de prix de départ dans cette zone. Pour les autres zones, Express dès 29 € est limitée
+à Montereau et ses communes proches ; Complet dès 49 € et Premium dès 79 €. Les tarifs sont toujours
+des prix de départ, confirmés avant intervention selon le véhicule et son état.
 
 Ton : professionnel, direct, jamais survendeur. Phrases courtes. Pas de remplissage.
 Longueur du corps de l'article : 500 à 700 mots, en français.
@@ -268,7 +276,7 @@ def build_article_html(slug, article):
 
   <section class="cta-band wrap">
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
-    <p>Devis rapide, sans engagement, directement sur WhatsApp.</p>
+    <p>Devis sans engagement sur WhatsApp. Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <div class="cta-actions">
       <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="{BASE}/blog/" class="btn btn-ghost">Voir tous les articles</a>

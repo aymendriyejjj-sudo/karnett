@@ -14,7 +14,7 @@ HEAD_COMMON = """<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="{root}css/karnett.css">
 """
 
-HEADER_NAV = """<a href="{root}#main" class="skip-link">Aller au contenu principal</a>
+HEADER_NAV = """<a href="#main" class="skip-link">Aller au contenu principal</a>
 
 <header>
   <div class="wrap nav">
@@ -49,7 +49,7 @@ FOOTER = """<footer>
     <div class="footer-top">
       <div class="footer-brand">
         <a href="{root}" class="logo"><span class="logo-mark"><span>K</span></span>Karnett</a>
-        <p>Nettoyage intérieur automobile à domicile. Basé à Montereau-Fault-Yonne, intervention dans le sud de la Seine-et-Marne.</p>
+        <p>Nettoyage intérieur automobile à domicile autour de Chartres et dans le sud de la Seine-et-Marne.</p>
       </div>
       <nav class="footer-col" aria-label="Prestations">
         <div class="k">Prestations</div>
@@ -60,6 +60,8 @@ FOOTER = """<footer>
       </nav>
       <nav class="footer-col" aria-label="Villes desservies">
         <div class="k">Villes desservies</div>
+        <a href="{root}nettoyage-voiture-chartres.html">Chartres</a>
+        <a href="{root}nettoyage-voiture-mainvilliers.html">Mainvilliers</a>
         <a href="{root}nettoyage-voiture-montereau-fault-yonne.html">Montereau-Fault-Yonne</a>
         <a href="{root}nettoyage-voiture-melun.html">Melun</a>
         <a href="{root}nettoyage-voiture-fontainebleau.html">Fontainebleau</a>

@@ -98,6 +98,7 @@
   <section class="page-hero wrap">
     <h1>Nettoyage intérieur voiture à Nemours — Karnett</h1>
     <p class="lead">Nemours, ville du Loing connue pour son château, fait partie de la zone élargie de Karnett. Le nettoyage intérieur automobile se déroule directement à votre domicile ou sur votre lieu de travail, à Nemours et dans les environs.</p>
+    <p>Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <div class="hero-actions">
       <a id="waHeroBtn" href="#" class="btn btn-wa">Demander un devis pour Nemours</a>
       <a href="https://karnett.fr/#tarifs" class="btn btn-ghost">Voir toutes les formules</a>
@@ -107,7 +108,7 @@
   <section class="section alt" aria-labelledby="why-h2">
     <div class="wrap content-block">
       <h2 id="why-h2">Pourquoi choisir Karnett à Nemours</h2>
-      <p>Pour Nemours, la prestation démarre à la formule Complet (49€), la ville étant plus éloignée de la base de Montereau-Fault-Yonne. Le matériel est apporté sur place, vous n'avez rien à préparer avant l'intervention.</p>
+      <p>Pour Nemours, la prestation démarre à la formule Complet (49€), la ville étant plus éloignée de la base de Montereau-Fault-Yonne. Karnett apporte le matériel ; prévoyez une prise électrique accessible.</p>
       <p>À Nemours, la prestation démarre à la formule Complet (49€). La formule Express (29€) est réservée à Montereau et aux communes proches.</p>
 
       <div class="inline-cta">
@@ -214,9 +215,10 @@
 <script>
   var WHATSAPP_NUMBER = "33782107303";
   function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture à Nemours. Véhicule : ... / Formule souhaitée : ...";
+  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture à Nemours. Véhicule : ... / Formule souhaitée : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non.";
   document.getElementById('waNavBtn').href = waLink(msgGeneric);
   document.getElementById('waMobileBtn').href = waLink(msgGeneric);
+  document.getElementById('waHeroBtn').href = waLink(msgGeneric);
   document.getElementById('waCtaBtn').href = waLink(msgGeneric);
   document.getElementById('waFinalBtn').href = waLink(msgGeneric);
   var navToggle = document.getElementById('navToggle');

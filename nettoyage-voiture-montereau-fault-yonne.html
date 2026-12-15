@@ -98,6 +98,7 @@
   <section class="page-hero wrap">
     <h1>Nettoyage intérieur voiture à Montereau-Fault-Yonne — Karnett</h1>
     <p class="lead">Montereau-Fault-Yonne est la ville où Karnett est basé : c'est ici, à la confluence de la Seine et de l'Yonne, que tout a commencé. Étant sur place, c'est la zone où les délais sont les plus courts et où la formule Express à 29€ est disponible.</p>
+    <p>Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <div class="hero-actions">
       <a id="waHeroBtn" href="#" class="btn btn-wa">Demander un devis pour Montereau-Fault-Yonne</a>
       <a href="https://karnett.fr/#tarifs" class="btn btn-ghost">Voir toutes les formules</a>
@@ -214,9 +215,10 @@
 <script>
   var WHATSAPP_NUMBER = "33782107303";
   function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture à Montereau-Fault-Yonne. Véhicule : ... / Formule souhaitée : ...";
+  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture à Montereau-Fault-Yonne. Véhicule : ... / Formule souhaitée : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non.";
   document.getElementById('waNavBtn').href = waLink(msgGeneric);
   document.getElementById('waMobileBtn').href = waLink(msgGeneric);
+  document.getElementById('waHeroBtn').href = waLink(msgGeneric);
   document.getElementById('waCtaBtn').href = waLink(msgGeneric);
   document.getElementById('waFinalBtn').href = waLink(msgGeneric);
   var navToggle = document.getElementById('navToggle');

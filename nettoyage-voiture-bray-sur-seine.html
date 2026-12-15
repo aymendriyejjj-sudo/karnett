@@ -98,6 +98,7 @@
   <section class="page-hero wrap">
     <h1>Nettoyage intérieur voiture à Bray-sur-Seine — Karnett</h1>
     <p class="lead">Bray-sur-Seine, commune au bord de la Seine proche de Provins, fait partie de la zone élargie desservie par Karnett.</p>
+    <p>Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <div class="hero-actions">
       <a id="waHeroBtn" href="#" class="btn btn-wa">Demander un devis pour Bray-sur-Seine</a>
       <a href="https://karnett.fr/#tarifs" class="btn btn-ghost">Voir toutes les formules</a>
@@ -206,9 +207,10 @@
 <script>
   var WHATSAPP_NUMBER = "33782107303";
   function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture à Bray-sur-Seine. Véhicule : ... / Formule souhaitée : ...";
+  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture à Bray-sur-Seine. Véhicule : ... / Formule souhaitée : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non.";
   document.getElementById('waNavBtn').href = waLink(msgGeneric);
   document.getElementById('waMobileBtn').href = waLink(msgGeneric);
+  document.getElementById('waHeroBtn').href = waLink(msgGeneric);
   document.getElementById('waCtaBtn').href = waLink(msgGeneric);
   document.getElementById('waFinalBtn').href = waLink(msgGeneric);
   var navToggle = document.getElementById('navToggle');

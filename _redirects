@@ -6,6 +6,11 @@
 /nettoyage-auto-melun /nettoyage-voiture-melun.html 301
 /nettoyage-auto-avon /nettoyage-voiture-avon.html 301
 
+/nettoyage-voiture-chartres /nettoyage-voiture-chartres.html 301!
+/nettoyage-voiture-mainvilliers /nettoyage-voiture-mainvilliers.html 301!
+/nettoyage-voiture-luce /nettoyage-voiture-luce.html 301!
+/nettoyage-voiture-luisant /nettoyage-voiture-luisant.html 301!
+
 # Netlify sert les fichiers HTML sur ces URLs sans extension : redirection forcee vers la canonique
 /nettoyage-voiture-avon /nettoyage-voiture-avon.html 301!
 /nettoyage-voiture-bois-le-roi /nettoyage-voiture-bois-le-roi.html 301!
