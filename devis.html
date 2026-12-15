@@ -73,6 +73,7 @@
       <div class="section-head">
         <h2 id="devis-titre">Préparer mon devis</h2>
         <p>Choisissez votre formule et votre date, dans toutes les zones desservies par Karnett. Les frais de déplacement s’ajoutent ; Karnett vous confirme le total et le créneau avant toute réservation.</p>
+        <p><strong>Véhicule très sale :</strong> Si l’intérieur est très sale et que cela n’a pas été signalé, un supplément peut s’appliquer si le nettoyage demande plus de travail. Son montant vous est indiqué avant le nettoyage et n’est appliqué qu’avec votre accord.</p>
       </div>
       <noscript><p>Si le formulaire ne s’affiche pas, indiquez directement votre formule, votre commune et votre date souhaitée sur WhatsApp.</p></noscript>
       <form class="quote-form" id="quote-form" hidden>
@@ -114,13 +115,17 @@
                 <option value="À vérifier">À vérifier</option>
               </select>
             </label>
+            <label for="quote-condition">État de l’intérieur (facultatif)
+              <input id="quote-condition" name="condition" type="text" maxlength="160" placeholder="Ex. tapis très boueux, sièges tachés">
+            </label>
           </div>
         </fieldset>
         <p id="quote-date-note" class="quote-hint">Les dates proposées couvrent les huit prochaines semaines. La date reste à confirmer par Karnett.</p>
-        <p id="quote-hint" class="quote-hint">Une prise 230 V près de la voiture est nécessaire. Le bouton ouvre WhatsApp : joignez deux photos de l’intérieur, puis envoyez le message quand vous êtes prêt.</p>
+        <p class="quote-hint">Une prise 230 V près de la voiture est nécessaire.</p>
+        <p id="quote-hint" class="quote-hint"><strong>Photos pour le devis :</strong> dans WhatsApp, joignez deux ou trois photos de l’intérieur (sièges, tapis, coffre), avec un gros plan des zones très sales. Vous ajoutez les photos avant d’envoyer le message.</p>
         <button type="submit" class="btn btn-wa" aria-describedby="quote-hint">Ouvrir mon devis dans WhatsApp</button>
       </form>
-      <p class="quote-fallback"><a href="https://wa.me/33782107303">Écrire directement à Karnett sur WhatsApp</a></p>
+      <p class="quote-fallback"><a href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis.%20Je%20joins%20des%20photos%20de%20l%E2%80%99int%C3%A9rieur%20%28si%C3%A8ges%2C%20tapis%2C%20coffre%29%20et%20je%20pr%C3%A9cise%20les%20zones%20tr%C3%A8s%20sales%20si%20besoin.">Écrire directement à Karnett sur WhatsApp</a></p>
     </div>
   </section>
 </main>

@@ -54,6 +54,7 @@
     var values = new FormData(form);
     var model = String(values.get('car') || '').trim();
     var city = String(values.get('town') || '').trim();
+    var condition = String(values.get('condition') || '').trim();
     if (!city || !model) {
       var empty = city ? car : town;
       empty.setCustomValidity(city ? 'Indiquez le modèle de votre voiture.' : 'Indiquez votre commune.');
@@ -78,6 +79,8 @@
       'Véhicule : ' + model,
       'Date souhaitée : ' + day,
       'Prise électrique accessible : ' + values.get('outlet'),
+      'État de l’intérieur : ' + (condition || 'non précisé'),
+      'Photos à joindre avant l’envoi : sièges, tapis et coffre ; gros plan des zones très sales.',
       'Pouvez-vous me confirmer le créneau, les frais de déplacement et le total ?'
     ].join('\n');
 
