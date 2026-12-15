@@ -242,3 +242,8 @@
 @media (max-width:520px){
   .city-list-grid{grid-template-columns:1fr;}
 }
+
+/* Exemple de prestation sur les pages locales */
+.local-proof{margin:20px 0 32px;max-width:440px;}
+.local-proof img{display:block;width:100%;height:auto;border:1px solid var(--line);}
+.local-proof figcaption{font-size:.875rem;color:var(--ink-soft);margin-top:8px;}
