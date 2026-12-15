@@ -270,3 +270,5 @@
   .quote-grid{grid-template-columns:1fr;}
   .quote-form .btn{width:100%;}
 }
+
+.quote-form [hidden]{display:none;}

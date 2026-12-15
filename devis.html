@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Devis de nettoyage intérieur à domicile | Karnett</title>
-<meta name="description" content="Demandez un devis de nettoyage intérieur auto à domicile, avec une date de week-end, dans toutes les zones Karnett.">
+<meta name="description" content="Demandez un devis pour votre voiture, votre canapé ou votre fauteuil en tissu. Choisissez une date de week-end et ajoutez vos photos dans WhatsApp.">
 <link rel="canonical" href="https://karnett.fr/devis.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0A0A0A">
@@ -13,14 +13,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Karnett">
 <meta property="og:title" content="Devis de nettoyage intérieur à domicile | Karnett">
-<meta property="og:description" content="Demandez un devis de nettoyage intérieur auto à domicile, avec une date de week-end, dans toutes les zones Karnett.">
+<meta property="og:description" content="Demandez un devis pour votre voiture, votre canapé ou votre fauteuil en tissu. Choisissez une date de week-end et ajoutez vos photos dans WhatsApp.">
 <meta property="og:url" content="https://karnett.fr/devis.html">
 <meta property="og:image" content="https://karnett.fr/images/avant-apres-1.webp">
 <meta property="og:locale" content="fr_FR">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Devis de nettoyage intérieur à domicile | Karnett">
-<meta name="twitter:description" content="Demandez un devis de nettoyage intérieur auto à domicile, avec une date de week-end, dans toutes les zones Karnett.">
+<meta name="twitter:description" content="Demandez un devis pour votre voiture, votre canapé ou votre fauteuil en tissu. Choisissez une date de week-end et ajoutez vos photos dans WhatsApp.">
 <meta name="twitter:image" content="https://karnett.fr/images/avant-apres-1.webp">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,19 +66,31 @@
 <main id="main">
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="/">Accueil</a> / <span>Devis</span></nav>
-    <h1>Devis pour un nettoyage intérieur de voiture</h1>
+    <h1>Devis de nettoyage à domicile</h1>
   </div>
 <section class="section alt quote-section" id="devis" aria-labelledby="devis-titre">
     <div class="wrap">
       <div class="section-head">
         <h2 id="devis-titre">Préparer mon devis</h2>
-        <p>Choisissez votre formule et votre date, dans toutes les zones desservies par Karnett. Les frais de déplacement s’ajoutent ; Karnett vous confirme le total et le créneau avant toute réservation.</p>
-        <p><strong>Véhicule très sale :</strong> Si l’intérieur est très sale et que cela n’a pas été signalé, un supplément peut s’appliquer si le nettoyage demande plus de travail. Son montant vous est indiqué avant le nettoyage et n’est appliqué qu’avec votre accord.</p>
+        <p>Choisissez votre prestation et votre date de week-end. Les frais de déplacement s’ajoutent ; Karnett vous confirme le total et le créneau avant toute réservation.</p>
+        <p id="quote-car-note"><strong>Véhicule très sale :</strong> Si l’intérieur est très sale et que cela n’a pas été signalé, un supplément peut s’appliquer si le nettoyage demande plus de travail. Son montant vous est indiqué avant le nettoyage et n’est appliqué qu’avec votre accord.</p>
       </div>
       <noscript><p>Si le formulaire ne s’affiche pas, indiquez directement votre formule, votre commune et votre date souhaitée sur WhatsApp.</p></noscript>
       <form class="quote-form" id="quote-form" hidden>
-        <fieldset class="quote-offers">
-          <legend>1. Choisissez votre formule</legend>
+        <fieldset>
+          <legend>1. Choisissez votre prestation</legend>
+          <div class="quote-grid">
+            <label for="quote-service">Qu’est-ce que vous souhaitez faire nettoyer ?
+              <select id="quote-service" name="service">
+                <option value="auto">Intérieur de voiture</option>
+                <option value="canape">Canapé en tissu</option>
+                <option value="fauteuil">Fauteuil ou autre assise en tissu</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset class="quote-offers" id="quote-auto-offers">
+          <legend>Formules voiture</legend>
           <div class="quote-grid">
             <label class="quote-option">
               <input type="radio" name="offer" value="sans" required>
@@ -99,8 +111,15 @@
             <label for="quote-postcode">Code postal
               <input id="quote-postcode" name="postcode" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" placeholder="28000" required>
             </label>
-            <label for="quote-car">Modèle de voiture
+            <label id="quote-car-label" for="quote-car">Modèle de voiture
               <input id="quote-car" name="car" type="text" maxlength="80" placeholder="Ex. Renault Clio" required>
+            </label>
+            <label id="quote-count-label" for="quote-count" hidden>
+              <span id="quote-count-caption">Nombre de places</span>
+              <input id="quote-count" name="count" type="number" inputmode="numeric" min="1" step="1" required disabled>
+            </label>
+            <label id="quote-material-label" for="quote-material" hidden>Matière du revêtement (si connue)
+              <input id="quote-material" name="material" type="text" maxlength="80" placeholder="Ex. coton ou velours" disabled>
             </label>
             <label for="quote-day">Date souhaitée
               <select id="quote-day" name="day" aria-describedby="quote-date-note" required>
@@ -115,17 +134,17 @@
                 <option value="À vérifier">À vérifier</option>
               </select>
             </label>
-            <label for="quote-condition">État de l’intérieur (facultatif)
+            <label for="quote-condition"><span id="quote-condition-caption">État de l’intérieur (facultatif)</span>
               <input id="quote-condition" name="condition" type="text" maxlength="160" placeholder="Ex. tapis très boueux, sièges tachés">
             </label>
           </div>
         </fieldset>
         <p id="quote-date-note" class="quote-hint">Les dates proposées couvrent les huit prochaines semaines. La date reste à confirmer par Karnett.</p>
-        <p class="quote-hint">Une prise 230 V près de la voiture est nécessaire.</p>
-        <p id="quote-hint" class="quote-hint"><strong>Photos pour le devis :</strong> dans WhatsApp, joignez deux ou trois photos de l’intérieur (sièges, tapis, coffre), avec un gros plan des zones très sales. Vous ajoutez les photos avant d’envoyer le message.</p>
+        <p class="quote-hint">Une prise 230 V accessible près de la zone à nettoyer est nécessaire.</p>
+        <p id="quote-hint" class="quote-hint"><strong>Photos pour le devis :</strong> dans WhatsApp, joignez deux ou trois photos de la voiture ou du mobilier, avec un gros plan des zones à traiter. Vous ajoutez les photos avant d’envoyer le message.</p>
         <button type="submit" class="btn btn-wa" aria-describedby="quote-hint">Ouvrir mon devis dans WhatsApp</button>
       </form>
-      <p class="quote-fallback"><a href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis.%20Je%20joins%20des%20photos%20de%20l%E2%80%99int%C3%A9rieur%20%28si%C3%A8ges%2C%20tapis%2C%20coffre%29%20et%20je%20pr%C3%A9cise%20les%20zones%20tr%C3%A8s%20sales%20si%20besoin.">Écrire directement à Karnett sur WhatsApp</a></p>
+      <p class="quote-fallback"><a href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis.%20Je%20pr%C3%A9cise%20la%20prestation%20et%20je%20joins%20des%20photos%20des%20zones%20%C3%A0%20traiter.">Écrire directement à Karnett sur WhatsApp</a></p>
     </div>
   </section>
 </main>
