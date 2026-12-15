@@ -71,7 +71,63 @@
     <p class="lead">À Chartres, vous pouvez demander un devis pour une voiture garée chez vous ou sur une place autorisée. Donnez votre secteur et dites si la prise est à l’extérieur ou dans un garage : ça permet de préparer l’accès avant le rendez-vous.</p>
     <p>Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <p class="price-note">Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.</p>
-    <div class="hero-actions"><a class="btn btn-wa" href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Chartres.%20V%C3%A9hicule%20%3A%20...%20/%20Cr%C3%A9neau%20samedi%20ou%20dimanche%20%3A%20...%20/%20Prise%20%C3%A9lectrique%20accessible%20%3A%20oui%20/%20non.">Demander un devis à Chartres</a><a href="#conditions" class="btn btn-ghost">Préparer le rendez-vous</a></div>
+    <div class="hero-actions">
+      <a class="btn btn-wa" href="#devis">Préparer mon devis</a>
+      <a href="#conditions" class="btn btn-ghost">Préparer le rendez-vous</a>
+    </div>
+  </section>
+  <section class="section alt quote-section" id="devis" aria-labelledby="devis-titre">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="devis-titre">Préparer mon devis à Chartres</h2>
+        <p>Choisissez votre formule et indiquez où se trouve la voiture. Les frais de déplacement s’ajoutent ; Karnett vous confirme le total et le créneau avant toute réservation.</p>
+      </div>
+      <form class="quote-form" id="quote-form" hidden>
+        <fieldset class="quote-offers">
+          <legend>1. Choisissez votre formule</legend>
+          <div class="quote-grid">
+            <label class="quote-option">
+              <input type="radio" name="offer" value="sans" required>
+              <span><strong>70 €</strong><br>Intérieur complet sans shampouinage</span>
+            </label>
+            <label class="quote-option">
+              <input type="radio" name="offer" value="avec" required>
+              <span><strong>100 €</strong><br>Intérieur complet avec shampouinage</span>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2. Précisez votre demande</legend>
+          <div class="quote-grid">
+            <label for="quote-postcode">Code postal
+              <input id="quote-postcode" name="postcode" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" placeholder="28000" required>
+            </label>
+            <label for="quote-car">Modèle de voiture
+              <input id="quote-car" name="car" type="text" maxlength="80" placeholder="Ex. Renault Clio" required>
+            </label>
+            <label for="quote-day">Jour souhaité
+              <select id="quote-day" name="day" required>
+                <option value="">Choisir un jour</option>
+                <option value="Samedi">Samedi</option>
+                <option value="Dimanche">Dimanche</option>
+                <option value="Samedi ou dimanche">Samedi ou dimanche</option>
+              </select>
+            </label>
+            <label for="quote-outlet">Prise électrique accessible
+              <select id="quote-outlet" name="outlet" required>
+                <option value="">Choisir une réponse</option>
+                <option value="Oui">Oui</option>
+                <option value="Non">Non</option>
+                <option value="À vérifier">À vérifier</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+        <p id="quote-hint" class="quote-hint">Une prise 230 V près de la voiture est nécessaire. Le bouton ouvre WhatsApp : joignez deux photos de l’intérieur, puis envoyez le message quand vous êtes prêt.</p>
+        <button type="submit" class="btn btn-wa" aria-describedby="quote-hint">Ouvrir mon devis dans WhatsApp</button>
+      </form>
+      <p class="quote-fallback"><a href="https://wa.me/33782107303">Écrire directement à Karnett sur WhatsApp</a></p>
+    </div>
   </section>
   <section class="section alt" aria-labelledby="prestation">
     <div class="wrap content-block">
@@ -112,8 +168,8 @@
   <section class="cta-band wrap">
     <h2>Un créneau le week-end à Chartres</h2>
     <div class="cta-actions">
-      <a class="btn btn-ghost" href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Chartres%20pour%20le%20nettoyage%20int%C3%A9rieur%20sans%20shampouinage%20%2870%20%E2%82%AC%20hors%20d%C3%A9placement%29.%20Mod%C3%A8le%20%3A%20...%20%2F%20Cr%C3%A9neau%20samedi%20ou%20dimanche%20%3A%20...%20%2F%20Prise%20%C3%A9lectrique%20accessible%20%3A%20oui%20%2F%20non.">70 € sans shampouinage</a>
-      <a class="btn btn-wa" href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Chartres%20pour%20le%20nettoyage%20int%C3%A9rieur%20avec%20shampouinage%20%28100%20%E2%82%AC%20hors%20d%C3%A9placement%29.%20Mod%C3%A8le%20%3A%20...%20%2F%20Cr%C3%A9neau%20samedi%20ou%20dimanche%20%3A%20...%20%2F%20Prise%20%C3%A9lectrique%20accessible%20%3A%20oui%20%2F%20non.">100 € avec shampouinage</a>
+      <a class="btn btn-ghost" href="#devis" data-quote-offer="sans">70 € sans shampouinage</a>
+      <a class="btn btn-wa" href="#devis" data-quote-offer="avec">100 € avec shampouinage</a>
     </div>
   </section>
 </main>
@@ -161,11 +217,8 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis à Chartres. Véhicule : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non.";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
+  document.getElementById('waNavBtn').href = '#devis';
+  document.getElementById('waMobileBtn').href = '#devis';
 
   var navToggle = document.getElementById('navToggle');
   var mobileMenu = document.getElementById('mobileMenu');
@@ -183,5 +236,6 @@
 </script>
 
 <script src="/scripts/consent.js" defer></script>
+<script src="/scripts/chartres-devis.js" defer></script>
 </body>
 </html>

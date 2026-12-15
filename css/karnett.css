@@ -247,3 +247,26 @@
 .local-proof{margin:20px 0 32px;max-width:440px;}
 .local-proof img{display:block;width:100%;height:auto;border:1px solid var(--line);}
 .local-proof figcaption{font-size:.875rem;color:var(--ink-soft);margin-top:8px;}
+
+/* Devis guidé de Chartres */
+.quote-section{scroll-margin-top:84px;}
+.quote-form{max-width:780px;padding:clamp(16px,4vw,36px);background:var(--white);border:1px solid var(--line);}
+.quote-form[hidden]{display:none;}
+.quote-form fieldset{margin:0 0 22px;padding:0;border:0;min-width:0;}
+.quote-form legend{font-weight:600;margin-bottom:12px;}
+.quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+.quote-grid label{display:block;font-size:15px;}
+.quote-grid input:not([type="radio"]),.quote-grid select{display:block;width:100%;margin-top:5px;padding:10px 12px;min-height:44px;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);font:inherit;font-size:16px;}
+.quote-grid .quote-option{display:flex;align-items:flex-start;gap:12px;padding:14px;border:1px solid var(--line);cursor:pointer;}
+.quote-option:has(input:checked){border-color:var(--ink);}
+.quote-option strong{font-size:21px;}
+.quote-option input{margin-top:6px;flex-shrink:0;}
+.quote-form :is(input,select,button):focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+.quote-hint,.quote-fallback{margin:0 0 14px;font-size:14px;color:var(--ink-soft);}
+.quote-fallback{margin:14px 0 0;}
+.quote-fallback a{text-decoration:underline;}
+.quote-form .btn{white-space:normal;}
+@media(max-width:600px){
+  .quote-grid{grid-template-columns:1fr;}
+  .quote-form .btn{width:100%;}
+}
