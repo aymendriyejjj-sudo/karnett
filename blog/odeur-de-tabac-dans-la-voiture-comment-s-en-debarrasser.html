@@ -48,7 +48,7 @@
     </nav>
     <div class="nav-cta">
       <a href="../#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -60,7 +60,7 @@
   <a href="../zones-desservies.html">Villes desservies</a>
   <a href="../blog/">Blog</a>
   <a href="../#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 
 <main id="main">
@@ -99,7 +99,7 @@
 <p>Si votre véhicule présente une odeur suspecte d'essence ou de brûlé, ou si vous soupçonnez un problème mécanique, consultez d'abord un garagiste. Le nettoyage intérieur n'est pas une réparation et ne résout pas les problèmes d'origine technique. Pour les sièges en cuir, vérifiez également la compatibilité des produits avant toute application.</p>
       <div class="inline-cta">
         <p>Un devis rapide et sans engagement, directement sur WhatsApp.</p>
-        <a id="waCtaBtn" href="#" class="btn btn-wa btn-small">Demander un devis</a>
+        <a id="waCtaBtn" href="/devis.html#devis" class="btn btn-wa btn-small">Demander un devis</a>
       </div>
 
       <h2>Villes concernées par cet article</h2>
@@ -135,7 +135,7 @@
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis rapide, sans engagement, directement sur WhatsApp.</p>
     <div class="cta-actions">
-      <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waFinalBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="https://karnett.fr/blog/" class="btn btn-ghost">Voir tous les articles</a>
     </div>
   </section>
@@ -183,13 +183,6 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture. Véhicule : ... / Ville : ... / Formule souhaitée : ...";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
-  document.getElementById('waCtaBtn').href = waLink(msgGeneric);
-  document.getElementById('waFinalBtn').href = waLink(msgGeneric);
 
   document.querySelectorAll('.article-date-relative').forEach(function (el) {
     var published = new Date(el.getAttribute('data-published'));

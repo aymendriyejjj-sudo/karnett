@@ -48,7 +48,7 @@
     </nav>
     <div class="nav-cta">
       <a href="../#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -60,7 +60,7 @@
   <a href="../zones-desservies.html">Villes desservies</a>
   <a href="../blog/">Blog</a>
   <a href="../#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 
 <main id="main">
@@ -83,7 +83,7 @@
 <p>Voyager avec un chien ou un chat, c'est pratique. C'est aussi une source constante de poils, d'odeurs et de saletés incrustées. La réponse directe : avec un animal présent régulièrement dans le véhicule, un nettoyage approfondi tous les un à deux mois est raisonnable. Entre deux, quelques gestes simples limitent l'accumulation. Mais certains problèmes, comme les odeurs tenaces ou les poils profondément incrustés dans les tissus, ne se règlent pas avec un aspirateur de poche.</p><h2>Ce que vous pouvez faire entre deux nettoyages</h2><p>Un entretien régulier réduit l'accumulation :</p><ul><li>Passer un rouleau adhésif ou une brosse en caoutchouc sur les sièges après chaque trajet.</li><li>Aérer le véhicule quelques minutes, surtout après un animal mouillé.</li><li>Aspirer le coffre ou la zone de transport dès qu'une couche de poils s'est formée.</li><li>Utiliser une housse de siège lavable si l'animal monte souvent.</li></ul><p>Ces gestes ralentissent la dégradation. Ils ne remplacent pas un nettoyage complet.</p><h2>Pourquoi les poils d'animaux posent un vrai problème</h2><p>Les poils s'enfoncent dans les fibres des sièges et des moquettes. Un aspirateur classique n'atteint pas toujours les couches profondes. Avec le temps, ils retiennent l'humidité et favorisent les mauvaises odeurs. Les moquettes de coffre, souvent poreuses, sont particulièrement concernées.</p><p>Les griffures légères sur les plastiques ou les revêtements de portière s'ajoutent à l'usure générale. Elles ne se traitent pas par le nettoyage, mais il est utile de les noter pour anticiper un éventuel entretien plus ciblé.</p><h2>À quel moment faire appel à un professionnel</h2><p>Quand l'odeur persiste malgré l'aération, quand les poils résistent à l'aspirateur, ou quand les sièges présentent des traces d'humidité ou de bave, un nettoyage professionnel est justifié. Le shampouinage des sièges, en particulier, permet de traiter les fibres en profondeur et d'extraire ce qu'un nettoyage de surface ne peut pas atteindre.</p><p>Certaines odeurs très marquées — urine, animal malade — peuvent nécessiter plusieurs interventions ou des traitements spécifiques. Il n'existe pas de garantie absolue d'élimination complète selon la nature et l'ancienneté de la souillure.</p><p><strong>Attention :</strong> si vous percevez une odeur d'essence ou de brûlé dans votre habitacle, ne cherchez pas d'abord une solution de nettoyage. Faites vérifier votre véhicule par un garagiste avant toute autre démarche.</p><h2>Les formules adaptées à ce type d'entretien</h2><p>Les tarifs des deux formules Karnett sont indiqués ci-dessous.</p><p>Comparez les deux formules dans le récapitulatif des tarifs ci-dessous.</p><p>Le service intervient à domicile, ce qui évite de déplacer le véhicule. Si vous êtes dans le secteur de <a href="/nettoyage-voiture-melun.html">Melun</a> ou de <a href="/nettoyage-voiture-fontainebleau.html">Fontainebleau</a>, Karnett intervient directement chez vous.</p>
       <div class="inline-cta">
         <p>Un devis rapide et sans engagement, directement sur WhatsApp.</p>
-        <a id="waCtaBtn" href="#" class="btn btn-wa btn-small">Demander un devis</a>
+        <a id="waCtaBtn" href="/devis.html#devis" class="btn btn-wa btn-small">Demander un devis</a>
       </div>
 
       <h2>Villes concernées par cet article</h2>
@@ -119,7 +119,7 @@
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis rapide, sans engagement, directement sur WhatsApp.</p>
     <div class="cta-actions">
-      <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waFinalBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="https://karnett.fr/blog/" class="btn btn-ghost">Voir tous les articles</a>
     </div>
   </section>
@@ -167,13 +167,6 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture. Véhicule : ... / Ville : ... / Formule souhaitée : ...";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
-  document.getElementById('waCtaBtn').href = waLink(msgGeneric);
-  document.getElementById('waFinalBtn').href = waLink(msgGeneric);
 
   document.querySelectorAll('.article-date-relative').forEach(function (el) {
     var published = new Date(el.getAttribute('data-published'));

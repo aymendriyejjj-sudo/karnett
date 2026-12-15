@@ -28,7 +28,7 @@ HEADER_NAV = """<a href="#main" class="skip-link">Aller au contenu principal</a>
     </nav>
     <div class="nav-cta">
       <a href="{root}#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -40,7 +40,7 @@ HEADER_NAV = """<a href="#main" class="skip-link">Aller au contenu principal</a>
   <a href="{root}zones-desservies.html">Villes desservies</a>
   <a href="{root}blog/">Blog</a>
   <a href="{root}#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 """
 
@@ -89,11 +89,6 @@ FOOTER = """<footer>
 """
 
 SCRIPT = """<script>
-  var WHATSAPP_NUMBER = "{wa}";
-  function waLink(msg){{ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }}
-  var msgGeneric = "{msg_generic}";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
   {extra_js}
   var navToggle = document.getElementById('navToggle');
   var mobileMenu = document.getElementById('mobileMenu');

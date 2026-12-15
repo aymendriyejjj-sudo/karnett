@@ -48,7 +48,7 @@
     </nav>
     <div class="nav-cta">
       <a href="/#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html?ville=Fontainebleau#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -60,7 +60,7 @@
   <a href="zones-desservies.html">Villes desservies</a>
   <a href="blog/">Blog</a>
   <a href="/#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html?ville=Fontainebleau#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 
 <main id="main">
@@ -77,7 +77,7 @@
     <p>Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <p class="price-note">Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.</p>
     <div class="hero-actions">
-      <a id="waHeroBtn" href="#" class="btn btn-wa">Demander un devis pour Fontainebleau</a>
+      <a id="waHeroBtn" href="/devis.html?ville=Fontainebleau#devis" class="btn btn-wa">Demander un devis pour Fontainebleau</a>
       <a href="https://karnett.fr/#tarifs" class="btn btn-ghost">Voir toutes les formules</a>
     </div>
   </section>
@@ -89,7 +89,7 @@
 
       <div class="inline-cta">
         <p>Devis gratuit et rapide, sans engagement, sur WhatsApp.</p>
-        <a id="waCtaBtn" href="#" class="btn btn-wa btn-small">Demander un devis</a>
+        <a id="waCtaBtn" href="/devis.html?ville=Fontainebleau#devis" class="btn btn-wa btn-small">Demander un devis</a>
       </div>
 
       <h2>Communes proches de Fontainebleau également desservies</h2>
@@ -139,7 +139,7 @@
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis rapide, sans engagement, directement sur WhatsApp.</p>
     <div class="cta-actions">
-      <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waFinalBtn" href="/devis.html?ville=Fontainebleau#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="https://karnett.fr/zones-desservies.html" class="btn btn-ghost">Voir toutes les villes desservies</a>
     </div>
   </section>
@@ -189,14 +189,6 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture à Fontainebleau. Véhicule : ... / Formule souhaitée : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non.";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
-  document.getElementById('waHeroBtn').href = waLink(msgGeneric);
-  document.getElementById('waCtaBtn').href = waLink(msgGeneric);
-  document.getElementById('waFinalBtn').href = waLink(msgGeneric);
   var navToggle = document.getElementById('navToggle');
   var mobileMenu = document.getElementById('mobileMenu');
   navToggle.addEventListener('click', function(){

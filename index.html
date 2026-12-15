@@ -48,7 +48,7 @@
     </nav>
     <div class="nav-cta">
       <a href="/#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -60,7 +60,7 @@
   <a href="/zones-desservies.html">Villes desservies</a>
   <a href="/blog/">Blog</a>
   <a href="/#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 
 <main id="main">
@@ -72,7 +72,7 @@
     <p class="quick-answer">Karnett nettoie l'intérieur de votre voiture chez vous, à Chartres, Mainvilliers et dans les communes proches, ainsi qu’à Montereau-Fault-Yonne et dans les autres zones desservies. Aspiration de l'habitacle, nettoyage des plastiques et des vitres, shampouinage des sièges et des tapis selon la formule choisie : choisissez la prestation adaptée à votre véhicule.</p>
     <p>En Eure-et-Loir : <a href="/nettoyage-voiture-chartres.html">nettoyage auto à Chartres</a> et <a href="/nettoyage-voiture-mainvilliers.html">nettoyage auto à Mainvilliers</a>.</p>
     <div class="hero-actions">
-      <a id="waHeroBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waHeroBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="#tarifs" class="btn btn-ghost">Voir les formules</a>
     </div>
     <p class="trust-line">
@@ -248,7 +248,7 @@
             <li>Nettoyage des plastiques, des portes et des vitres intérieures</li>
             <li>Nettoyage des recoins de l’habitacle</li>
           </ul>
-          <a id="waSansBtn" href="#" class="btn btn-ghost">Réserver sans shampouinage</a>
+          <a id="waSansBtn" href="/devis.html?formule=sans#devis" class="btn btn-ghost">Réserver sans shampouinage</a>
         </div>
         <div class="price-card">
           <div class="price-name">Avec shampouinage</div>
@@ -259,7 +259,7 @@
             <li>Shampouinage des sièges en tissu, des tapis et de la moquette</li>
             <li>Soin adapté pour les sièges en cuir</li>
           </ul>
-          <a id="waAvecBtn" href="#" class="btn btn-wa">Réserver avec shampouinage</a>
+          <a id="waAvecBtn" href="/devis.html?formule=avec#devis" class="btn btn-wa">Réserver avec shampouinage</a>
         </div>
       </div>
       <p class="price-note">Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.</p>
@@ -379,7 +379,7 @@
         <div class="contact-lead">
           <h2 id="contact-h2">Réservez en 2 minutes sur WhatsApp</h2>
           <p>Écrivez-moi votre véhicule, votre ville et la formule souhaitée. Je vous réponds rapidement avec un créneau et un tarif précis.</p>
-          <a id="waContactBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a><br>
+          <a id="waContactBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a><br>
           <a id="telBtn" href="tel:+33782107303" class="btn btn-ghost">Appeler directement</a>
         </div>
         <div>
@@ -398,7 +398,7 @@
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis rapide, sans engagement, directement sur WhatsApp.</p>
     <div class="cta-actions">
-      <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waFinalBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="#tarifs" class="btn btn-ghost">Revoir les formules</a>
     </div>
   </section>
@@ -451,17 +451,6 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture. Véhicule : ... / Ville : ... / Formule souhaitée : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non.";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
-  document.getElementById('waHeroBtn').href = waLink(msgGeneric);
-  document.getElementById('waContactBtn').href = waLink(msgGeneric);
-  document.getElementById('waFinalBtn').href = waLink(msgGeneric);
-  document.getElementById('waSansBtn').href = waLink(msgFormule("sans shampouinage (70 € + déplacement)"));
-  document.getElementById('waAvecBtn').href = waLink(msgFormule("avec shampouinage (100 € + déplacement)"));
-  function msgFormule(f){ return "Bonjour Karnett, je souhaite réserver la formule " + f + " (nettoyage intérieur). Véhicule : ... / Ville : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non."; }
 
   var cmp = document.getElementById('compare');
   if(cmp){

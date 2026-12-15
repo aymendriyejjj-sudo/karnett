@@ -75,7 +75,7 @@
     </nav>
     <div class="nav-cta">
       <a href="../#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -87,7 +87,7 @@
   <a href="../zones-desservies.html">Villes desservies</a>
   <a href="../blog/">Blog</a>
   <a href="../#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 
 <main id="main">
@@ -110,7 +110,7 @@
 <p>Avant de revendre une voiture, la première impression compte. Un acheteur qui monte dans un habitacle propre est immédiatement plus à l'aise. À l'inverse, des tapis encrassés, des sièges tachés ou une mauvaise odeur peuvent faire douter, même si le véhicule est en bon état mécanique. Nettoyer l'intérieur est donc un geste concret — mais il a ses limites : certaines taches anciennes ou odeurs persistantes ne disparaissent pas complètement, quel que soit le traitement.</p><h2>Ce que remarque un acheteur en premier</h2><p>L'intérieur d'un véhicule se lit comme un carnet de bord. Poussière sur le tableau de bord, traces sur les vitres, odeurs de tabac ou d'animal : chaque détail envoie un signal. Un habitacle visiblement entretenu suggère que le reste du véhicule l'a été aussi. Ce n'est pas une garantie, mais c'est une impression qui compte dans la décision d'achat.</p><h2>Ce qu'un nettoyage professionnel peut corriger</h2><p>Un nettoyage intérieur rigoureux permet d'éliminer :</p><ul><li>La poussière, les miettes et les débris incrustés dans les recoins</li><li>Les traces sur les plastiques, le tableau de bord et les vitres intérieures</li><li>Les odeurs légères dues à l'usage courant</li><li>Les taches récentes sur les sièges ou la moquette</li></ul><p>Les tarifs des deux formules Karnett sont indiqués ci-dessous.</p><h2>Ce qu'un nettoyage ne peut pas remplacer</h2><p>Certaines taches très anciennes, profondément incrustées dans les fibres, peuvent résister au nettoyage. Les odeurs de tabac fortement ancrées dans les mousses de siège ne disparaissent pas toujours complètement. Il est préférable d'en informer l'acheteur plutôt que de laisser croire à un résultat garanti.</p><p>Si vous constatez une odeur d'essence persistante, d'huile brûlée ou tout signe inhabituel, consultez d'abord un professionnel de l'automobile. Un nettoyage intérieur ne traite pas les problèmes mécaniques ou électriques.</p><h2>Préparer la visite sans se déplacer</h2><p>Karnett intervient directement à votre domicile ou sur votre lieu de stationnement. Si vous habitez à <a href="/nettoyage-voiture-melun.html">Melun</a> ou à <a href="/nettoyage-voiture-fontainebleau.html">Fontainebleau</a>, un créneau peut être réservé rapidement avant une mise en vente. Pas besoin de prévoir une demi-journée ou de se rendre dans un centre spécialisé.</p><h2>Choisir la bonne formule selon l'état du véhicule</h2><p>Voici comment orienter votre choix :</p><p>Comparez les deux formules dans le récapitulatif des tarifs ci-dessous.</p><p>En cas de doute sur la formule adaptée, il vaut mieux décrire précisément l'état du véhicule au moment de la réservation.</p>
       <div class="inline-cta">
         <p>Un devis rapide et sans engagement, directement sur WhatsApp.</p>
-        <a id="waCtaBtn" href="#" class="btn btn-wa btn-small">Demander un devis</a>
+        <a id="waCtaBtn" href="/devis.html#devis" class="btn btn-wa btn-small">Demander un devis</a>
       </div>
 
       <h2>Villes concernées par cet article</h2>
@@ -146,7 +146,7 @@
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis rapide, sans engagement, directement sur WhatsApp.</p>
     <div class="cta-actions">
-      <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waFinalBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="https://karnett.fr/blog/" class="btn btn-ghost">Voir tous les articles</a>
     </div>
   </section>
@@ -194,13 +194,6 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture. Véhicule : ... / Ville : ... / Formule souhaitée : ...";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
-  document.getElementById('waCtaBtn').href = waLink(msgGeneric);
-  document.getElementById('waFinalBtn').href = waLink(msgGeneric);
 
   document.querySelectorAll('.article-date-relative').forEach(function (el) {
     var published = new Date(el.getAttribute('data-published'));

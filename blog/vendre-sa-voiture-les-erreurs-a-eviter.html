@@ -48,7 +48,7 @@
     </nav>
     <div class="nav-cta">
       <a href="../#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -60,7 +60,7 @@
   <a href="../zones-desservies.html">Villes desservies</a>
   <a href="../blog/">Blog</a>
   <a href="../#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 
 <main id="main">
@@ -83,7 +83,7 @@
 <p>Vendre sa voiture au meilleur prix, ça se prépare. Pourtant, beaucoup de vendeurs perdent de l'argent à cause d'erreurs simples : un intérieur encombré, des odeurs tenaces, des taches visibles sur les sièges. Ces détails parlent à l'acheteur avant même qu'il pose une question. Certains peuvent être corrigés facilement, d'autres non — il faut savoir faire la différence.</p><h2>Laisser l'habitacle dans son état quotidien</h2><p>L'erreur la plus fréquente : présenter la voiture telle qu'on l'utilise au quotidien. Miettes sous les sièges, traces de doigts sur les vitres, poussière sur le tableau de bord. Pour un acheteur, un habitacle négligé donne l'impression d'une voiture mal entretenue dans l'ensemble, même si la mécanique est irréprochable. Un nettoyage complet de l'intérieur est le minimum avant toute visite ou photo.</p><h2>Ignorer les odeurs persistantes</h2><p>Les odeurs sont souvent sous-estimées par le propriétaire qui s'y est habitué. Tabac, animaux, nourriture ou humidité : un acheteur les perçoit immédiatement à l'ouverture de la portière. Un aérosol masque les odeurs temporairement, il ne les supprime pas. Un shampouinage des sièges et un nettoyage en profondeur des textiles peuvent réduire significativement ces odeurs, sans garantie de disparition totale selon leur ancienneté et leur origine.</p><p>En revanche, si vous percevez une odeur d'essence ou de brûlé, consultez un professionnel de l'automobile avant toute chose. Le nettoyage n'est pas une solution à un problème mécanique ou à une fuite.</p><h2>Négliger les sièges et les tapis</h2><p>Les sièges tachés et les tapis encrassés sont les premiers éléments que l'acheteur observe en s'installant. Des traces de siège enfant, des auréoles ou des tapis noirs de crasse font systématiquement baisser la perception du véhicule. Certaines taches anciennes ou profondément incrustées résistent même à un shampouinage professionnel — mieux vaut être réaliste sur ce point et ne pas promettre un résultat impossible.</p><h2>Prendre des photos sans avoir nettoyé</h2><p>Les annonces en ligne sont souvent la première impression que donnera votre voiture. Des photos avec un tableau de bord poussiéreux, des vitres sales ou des sièges froissés réduisent l'attractivité de l'annonce et le nombre de contacts. Nettoyez l'intérieur avant de sortir l'appareil photo, pas après.</p><h2>Sous-estimer l'impact du nettoyage sur le prix</h2><p>Un intérieur propre et soigné ne garantit pas un prix de vente plus élevé, mais un intérieur sale en justifie souvent un plus bas. L'acheteur qui constate un habitacle dégradé a un argument concret pour négocier. Investir dans un nettoyage professionnel avant la vente peut donc être rentable, selon l'état de départ du véhicule.</p><p>Les tarifs des deux formules Karnett sont indiqués ci-dessous.</p>
       <div class="inline-cta">
         <p>Un devis rapide et sans engagement, directement sur WhatsApp.</p>
-        <a id="waCtaBtn" href="#" class="btn btn-wa btn-small">Demander un devis</a>
+        <a id="waCtaBtn" href="/devis.html#devis" class="btn btn-wa btn-small">Demander un devis</a>
       </div>
 
       <h2>Villes concernées par cet article</h2>
@@ -119,7 +119,7 @@
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis rapide, sans engagement, directement sur WhatsApp.</p>
     <div class="cta-actions">
-      <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waFinalBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="https://karnett.fr/blog/" class="btn btn-ghost">Voir tous les articles</a>
     </div>
   </section>
@@ -167,13 +167,6 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis pour le nettoyage intérieur de ma voiture. Véhicule : ... / Ville : ... / Formule souhaitée : ...";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
-  document.getElementById('waCtaBtn').href = waLink(msgGeneric);
-  document.getElementById('waFinalBtn').href = waLink(msgGeneric);
 
   document.querySelectorAll('.article-date-relative').forEach(function (el) {
     var published = new Date(el.getAttribute('data-published'));

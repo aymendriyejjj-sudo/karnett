@@ -48,7 +48,7 @@
     </nav>
     <div class="nav-cta">
       <a href="/#tarifs" class="btn btn-ghost btn-small">Voir les tarifs</a>
-      <a id="waNavBtn" href="#" class="btn btn-primary btn-small">Devis WhatsApp</a>
+      <a id="waNavBtn" href="/devis.html?ville=Luisant#devis" class="btn btn-primary btn-small">Devis WhatsApp</a>
       <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -60,7 +60,7 @@
   <a href="/zones-desservies.html">Villes desservies</a>
   <a href="/blog/">Blog</a>
   <a href="/#faq">FAQ</a>
-  <a id="waMobileBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+  <a id="waMobileBtn" href="/devis.html?ville=Luisant#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
 </div>
 
 <main id="main">
@@ -71,7 +71,7 @@
     <p class="lead">À Luisant, si vous avez surtout besoin de nettoyer la banquette arrière et le coffre, joignez une photo de chacun. Pour des sièges en tissu tachés, signalez-le afin de choisir la formule avec shampouinage.</p>
     <p>Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <p class="price-note">Le nettoyage intérieur complet coûte 70 € sans shampouinage ou 100 € avec shampouinage. Des frais de déplacement s’ajoutent. Le montant des frais et le prix total sont confirmés avant la réservation.</p>
-    <div class="hero-actions"><a class="btn btn-wa" href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Luisant.%20V%C3%A9hicule%20%3A%20...%20/%20Cr%C3%A9neau%20samedi%20ou%20dimanche%20%3A%20...%20/%20Prise%20%C3%A9lectrique%20accessible%20%3A%20oui%20/%20non.">Demander un devis à Luisant</a><a href="#conditions" class="btn btn-ghost">Préparer le rendez-vous</a></div>
+    <div class="hero-actions"><a class="btn btn-wa" href="/devis.html?ville=Luisant#devis">Demander un devis à Luisant</a><a href="#conditions" class="btn btn-ghost">Préparer le rendez-vous</a></div>
   </section>
   <section class="section alt" aria-labelledby="prestation">
     <div class="wrap content-block">
@@ -107,8 +107,8 @@
   <section class="cta-band wrap">
     <h2>Un créneau le week-end à Luisant</h2>
     <div class="cta-actions">
-      <a class="btn btn-ghost" href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Luisant%20pour%20le%20nettoyage%20int%C3%A9rieur%20sans%20shampouinage%20%2870%20%E2%82%AC%20hors%20d%C3%A9placement%29.%20Mod%C3%A8le%20%3A%20...%20%2F%20Cr%C3%A9neau%20samedi%20ou%20dimanche%20%3A%20...%20%2F%20Prise%20%C3%A9lectrique%20accessible%20%3A%20oui%20%2F%20non.">70 € sans shampouinage</a>
-      <a class="btn btn-wa" href="https://wa.me/33782107303?text=Bonjour%20Karnett%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Luisant%20pour%20le%20nettoyage%20int%C3%A9rieur%20avec%20shampouinage%20%28100%20%E2%82%AC%20hors%20d%C3%A9placement%29.%20Mod%C3%A8le%20%3A%20...%20%2F%20Cr%C3%A9neau%20samedi%20ou%20dimanche%20%3A%20...%20%2F%20Prise%20%C3%A9lectrique%20accessible%20%3A%20oui%20%2F%20non.">100 € avec shampouinage</a>
+      <a class="btn btn-ghost" href="/devis.html?ville=Luisant&amp;formule=sans#devis">70 € sans shampouinage</a>
+      <a class="btn btn-wa" href="/devis.html?ville=Luisant&amp;formule=avec#devis">100 € avec shampouinage</a>
     </div>
   </section>
 </main>
@@ -156,11 +156,6 @@
 </footer>
 
 <script>
-  var WHATSAPP_NUMBER = "33782107303";
-  function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var msgGeneric = "Bonjour Karnett, je souhaite un devis à Luisant. Véhicule : ... / Créneau samedi ou dimanche : ... / Prise électrique accessible : oui / non.";
-  document.getElementById('waNavBtn').href = waLink(msgGeneric);
-  document.getElementById('waMobileBtn').href = waLink(msgGeneric);
 
   var navToggle = document.getElementById('navToggle');
   var mobileMenu = document.getElementById('mobileMenu');

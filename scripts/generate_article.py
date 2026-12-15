@@ -247,7 +247,7 @@ def build_article_html(slug, article):
 {article['body_html']}
       <div class="inline-cta">
         <p>Un devis rapide et sans engagement, directement sur WhatsApp.</p>
-        <a id="waCtaBtn" href="#" class="btn btn-wa btn-small">Demander un devis</a>
+        <a id="waCtaBtn" href="/devis.html#devis" class="btn btn-wa btn-small">Demander un devis</a>
       </div>
 
       <h2>Villes concernées par cet article</h2>
@@ -277,7 +277,7 @@ def build_article_html(slug, article):
     <h2>Votre voiture mérite un intérieur impeccable.</h2>
     <p>Devis sans engagement sur WhatsApp. Interventions le samedi et le dimanche uniquement, sur rendez-vous. Prévoyez une prise électrique 230 V accessible à proximité du véhicule.</p>
     <div class="cta-actions">
-      <a id="waFinalBtn" href="#" class="btn btn-wa">Demander un devis sur WhatsApp</a>
+      <a id="waFinalBtn" href="/devis.html#devis" class="btn btn-wa">Demander un devis sur WhatsApp</a>
       <a href="{BASE}/blog/" class="btn btn-ghost">Voir tous les articles</a>
     </div>
   </section>
@@ -340,13 +340,7 @@ def build_article_html(slug, article):
   });
 """
 
-    extra_js = (
-        "document.getElementById('waCtaBtn').href = waLink(msgGeneric);\n"
-        "  document.getElementById('waFinalBtn').href = waLink(msgGeneric);\n"
-        + relative_date_js
-    )
-
-    return page_shell("../", title, description, canonical, og_image, body, schema, extra_js=extra_js)
+    return page_shell("../", title, description, canonical, og_image, body, schema, extra_js=relative_date_js)
 
 
 def update_sitemap(slug):
